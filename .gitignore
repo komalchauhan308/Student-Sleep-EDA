@@ -1,0 +1,10 @@
+# R session history and saved workspace
+.Rhistory
+.RData
+.Ruserdata
+
+# RStudio local settings
+.Rproj.user/
+
+# Temporary files
+*.tmp
