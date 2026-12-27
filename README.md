@@ -6,6 +6,10 @@ This project explores student sleep patterns, screen time, lifestyle habits and 
 
 The analysis focuses on how daily routines vary across student groups and how these habits are associated with academic performance.
 
+## 🌐 Live R Report
+
+[View the full R report](https://komalchauhan308.github.io/Student-Sleep-EDA/students_sleep-project.html)
+
 ## 🎯 Project Objectives
 
 - Analyze sleep duration and bedtime patterns among students.
@@ -13,7 +17,7 @@ The analysis focuses on how daily routines vary across student groups and how th
 - Compare sleep habits across age groups and chronotypes.
 - Examine CGPA and class attendance across student categories.
 - Understand how lifestyle habits differ among students.
-- Present findings through visualizations and short observations.
+- Present findings through visualizations and observations.
 
 ## 🛠️ Tools & Technologies
 
@@ -65,6 +69,20 @@ The project includes 35 analysis questions, along with visualizations and observ
 - CGPA across semester types
 - Study hours across primary device categories
 
+## 🖼️ Key Visualizations
+
+### Student Distribution by Gender
+
+![Student Distribution by Gender](images/gender-distribution.png)
+
+### Students by Residence Type
+
+![Students by Residence Type](images/residence-type.png)
+
+### Class Attendance
+
+![Class Attendance](images/class-attendance.png)
+
 ## 📈 Key Findings
 
 - Young adults were the largest age group, with 305 students.
@@ -78,7 +96,10 @@ The project includes 35 analysis questions, along with visualizations and observ
 
 ```text
 Student-Sleep-EDA/
-│
+├── images/
+│   ├── class-attendance.png
+│   ├── gender-distribution.png
+│   └── residence-type.png
 ├── Student_sleep project.R
 ├── students_sleep project.Rmd
 ├── students_sleep-project.html
